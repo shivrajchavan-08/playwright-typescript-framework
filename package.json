@@ -1,0 +1,36 @@
+{
+  "name": "playwright_webapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+
+    "test:headed": "playwright test --headed",
+
+    "test:parallel": "playwright test --workers=3",
+
+    "test:parallel:headed": "playwright test --workers=3 --headed",
+
+    "test:single": "playwright test --workers=1",
+
+    "test:ci": "playwright test --workers=2 --reporter=html",
+
+    "test:report": "playwright show-report",
+
+    "test:debug": "playwright test --debug"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.4.2"
+  }
+}
